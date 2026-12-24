@@ -1,4 +1,4 @@
-<img width="2556" height="1342" alt="image" src="https://github.com/user-attachments/assets/1c8601aa-0103-4bd9-98c0-30ff29781617" /># pi-small-enhance
+# pi-small-enhance
 Fix Pi Roam: it does not support the three-model configuration from the third-party API. Please extend it to handle all three models.
 
 ```json
@@ -16,3 +16,5 @@ Fix Pi Roam: it does not support the three-model configuration from the third-pa
   ]
 }
 ```
+
+<img width="2556" height="1342" alt="image" src="https://github.com/user-attachments/assets/1c8601aa-0103-4bd9-98c0-30ff29781617" />
